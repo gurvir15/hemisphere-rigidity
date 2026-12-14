@@ -1,0 +1,8 @@
+Ninth-frequency coefficient: -1/4
+Excess coefficients in epsilon: 9/8 -45/16
+Affine upper comparison 10108872908399181/14600000000000000
+Two-frequency pair: B in (.69237741109260, .69237741109262)
+                   c1 in (.69237731597045, .69237731597048)
+Third harmonic alone: B in (.69222170945, .69222170946)
+Affine minimum in (.692377412, .692388556)
+All rational checks passed.
